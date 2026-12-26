@@ -1,0 +1,26 @@
+name: Suggest an improvement
+description: Tell us what would help you use the website.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: This suggestion is public. Remove personal data, private links and account details from the text and any screenshots.
+  - type: input
+    id: area
+    attributes:
+      label: Which part of the site?
+      placeholder: Driver profile, Garage
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help, and why?
+    validations:
+      required: true
