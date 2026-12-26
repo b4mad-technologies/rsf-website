@@ -1,6 +1,6 @@
 # RallySimFans website beta
 
-[Follow the beta feedback](https://github.com/b4mad-technologies/rsf-website/issues) · [Report a problem or suggest an improvement](https://github.com/b4mad-technologies/rsf-website/issues/new/choose)
+[Follow the December reports](https://github.com/b4mad-technologies/rsf-website/issues/1) · [See the changes in pictures](docs/december-beta.md) · [Report a problem or suggest an improvement](https://github.com/b4mad-technologies/rsf-website/issues/new/choose)
 
 This is the public place to follow changes to the RallySimFans website beta. Drivers, organisers and spectators are welcome. You can read the reports without a beta account.
 
